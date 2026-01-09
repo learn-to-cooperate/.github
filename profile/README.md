@@ -5,10 +5,10 @@ in writing, in code, and in shared thinking.
 
 ## Repositories
 
-- **[learn-to-cooperate.github.io](../learn-to-cooperate.github.io)**
+- **[learn-to-cooperate.github.io](https://github.com/learn-to-cooperate/learn-to-cooperate.github.io)**
   Public-facing essays and framing.
 
-- **[notes](../notes)** 
+- **[notes](https://github.com/learn-to-cooperate/notes)** 
   Working notes, fragments, and evolving ideas.
   Issues are used for discussion.
 
